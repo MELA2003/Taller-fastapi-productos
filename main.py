@@ -380,20 +380,24 @@ def crear_producto_postgresql(datos: CrearProductoPostgreSQL):
 
 
 
+# ==========================================
+# DEPENDENCIAS DEL PROYECTO
+# ==========================================
 
+# FastAPI: permite crear la API REST.
+# Uvicorn: servidor para ejecutar FastAPI.
+# SQLModel: permite trabajar con SQLite.
+# Psycopg: permite conectarse a PostgreSQL.
 
+# INSTALAR LAS DEPENDENCIAS
+# python -m pip install fastapi uvicorn sqlmodel psycopg[binary]
 
-
-
-
-
-# NOTAS
-# Instalar las bibliotecas en .venv
-# .\.venv\Scripts\python.exe -m pip install fastapi uvicorn sqlmodel
-# compruebaR la instalación
-# .\.venv\Scripts\python.exe -m pip show uvicorn
-# Ejecutar la app de FastAPI
-# .\.venv\Scripts\python.exe -m uvicorn main:app --reload
+# EJECUTAR FASTAPI
 # python -m uvicorn main:app --reload
-# 
-# http://127.0.0.1:8000
+
+# ABRIR SWAGGER
+# http://127.0.0.1:8000/docs
+
+# BASE DE DATOS
+# SQLite: tienda.db
+
