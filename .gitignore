@@ -1,0 +1,21 @@
+﻿# ENTORNO VIRTUAL
+.venv/
+venv/
+
+# VARIABLES PRIVADAS
+.env
+.env.*
+!.env.example
+
+# ARCHIVOS TEMPORALES DE PYTHON
+__pycache__/
+*.pyc
+
+# BASES DE DATOS LOCALES
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# CONFIGURACION LOCAL
+.vscode/
